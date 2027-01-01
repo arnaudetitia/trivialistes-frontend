@@ -46,35 +46,57 @@
     .mat-column-manche3,
     .mat-column-manche4,
     .mat-column-manche5,
-    .mat-column-manche6,
-    .mat-column-mortSubite {
-      min-width: 300px;
+    .mat-column-manche6 {
+      min-width: 500px;
     }
 
-    .td {
-      height: 100px;
+    .mat-column-mortSubite {
+      min-width: 400px;
     }
 
     .manche-cell-container {
       display: flex;
       flex-direction: column;
 
-      span {
-        height: 49px;
+      padding-top: 0.5vh;
+      padding-bottom: 0.5vh;
+
+      .question-container {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+
+        &:first-of-type {
+          margin-bottom: 0.75vh;
+        }
+
+        .cache-question,
+        .champ-question {
+          font-size: 1vw;
+
+          text-align: center;
+        }
+
+        .cache-question {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          width: 35%;
+
+          font-size: 0.75vw;
+        }
+
+        .champ-question {
+          width: 63%;
+          padding: 0.25vh;
+        }
       }
 
-      .badge-categorie {
-        margin-right: 5px;
-        padding: 2px;
-        background-color: $couleur-champ;
-        color: white;
-      }
+      .mort-subite {
+        padding: 0.25vh;
+        font-size: 1vw;
 
-      .separator {
-        width: 100%;
-        height: 2px;
-        background-color: lightgray;
-        margin-bottom: 2px;
+        text-align: center;
       }
     }
   }
