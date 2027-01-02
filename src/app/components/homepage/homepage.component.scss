@@ -27,16 +27,24 @@
     }
   }
 
-  .btn-primary {
+  .partie-button,
+  .admin-button {
     width: 40vw;
+    height: fit-content;
+    margin-bottom: 1vh;
+
+    background-color: #0d6efd;
     border-width: 1vh;
     border-color: black;
+    color: white;
 
     font-size: 6vh;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+    font-weight: 400 !important;
+    letter-spacing: normal !important;
   }
 
-  .btn-primary {
-    margin-bottom: 1vh;
+  .partie-button:hover {
+    background-color: #0d6eec;
   }
 }
